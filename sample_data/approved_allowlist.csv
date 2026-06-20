@@ -1,0 +1,4 @@
+ip_or_cidr,owner,justification,approved_date,review_date
+203.0.113.10/32,Vendor Integration Team,SFTP partner feed,2026-01-15,2026-07-15
+203.0.113.20/32,Data Team,Analytics export endpoint,2025-06-01,2026-06-01
+198.51.100.5/32,Security Team,Vendor scanning IP,2026-05-01,2026-06-25

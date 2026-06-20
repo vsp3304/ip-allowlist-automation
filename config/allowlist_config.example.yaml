@@ -1,0 +1,19 @@
+# Example configuration for ip_allowlist_automation.py
+# Copy to allowlist_config.yaml and adjust as needed.
+# (Note: current script version takes these as CLI flags; this file
+# documents the same options for use in a scheduled/cron wrapper.)
+
+review_warning_days: 14   # flag approved entries as "expiring soon" within this many days
+
+output:
+  format: csv
+  path: change_request.csv
+
+sources:
+  approved_allowlist: sample_data/approved_allowlist.csv
+  current_config: sample_data/current_config.csv
+
+notifications:
+  # Optional: wire this up to email/Slack/ServiceNow in a wrapper script
+  notify_on_unauthorized_entries: true
+  notify_on_expired_entries: true
